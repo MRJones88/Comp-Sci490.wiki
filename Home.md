@@ -6,5 +6,5 @@ Welcome to the Comp-Sci490 wiki!
 * Google task [google.html](https://mrjones88.github.io/Comp-Sci490/ICP1-master/Sources/Googleclone.html)
 
 ## ICP 2 
-* [Calculator](https://mrjones88.github.io/Comp-Sci490/ICP2-master/Calculator/Sources/index.html)
-* [RWD Task](https://mrjones88.github.io/Comp-Sci490/ICP2-master/rwdtask/input.html)
+* Responsive [Calculator](https://mrjones88.github.io/Comp-Sci490/ICP2-master/Calculator/Sources/index.html)
+* RWD Task [Webpage](https://mrjones88.github.io/Comp-Sci490/ICP2-master/rwdtask/input.html)
