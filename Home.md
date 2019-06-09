@@ -8,14 +8,14 @@ Welcome to the Comp-Sci490 wiki!
 
 ## Functions utilized
 * Ordered list - were used to number steps taken at certain parts during the project
-* unordered list - much like this list, they were used to break content into smaller sections with out suggesting any order. 
-* heading - heading tags such as [<h1></h1>] were used to give structor to the website and put emphasis on titles, names, and heading.
-* paragraphs - the paragraph tag <p></p> was used to add a block of text to the sight that took up 100% of the width of the page.
-* divide - the divide tag <div></div> much like a paragraph tag was used to break up the content into sections. however the div tag is not limited to text, it acts a a paragraph tag for other code such as headings and lists.
-* span - span <span></span> is used to block out a section in code but not on screen. this means that you can use span to incert text and code into a line on the site with out issuing a break line.
-* iframe - the iframe tag <iframe src=""></iframe> was used to embed the youtube video onto the web site. being i
-* links - the a tag for links <a href=""></a> was used to link other URLs into the site.
-* pictures -  the image tag <img src="" alt=""> was used to place a picture on the site.
+* unordered list - much like this list, they were used to break content into smaller sections without suggesting any order. 
+* heading - heading tags such as <"h1"><"/h1"> were used to give structure to the website and put emphasis on titles, names, and heading.
+* paragraphs - the paragraph tag <"p"><"/p"> was used to add a block of text to the sight that took up 100% of the width of the page.
+* divide - the divide tag <"div"><"/div"> much like a paragraph tag was used to break up the content into sections. however the div tag is not limited to text, it acts a paragraph tag for other code such as headings and lists.
+* span - span <"span"><"/span"> is used to block out a section in code but not on screen. this means that you can use span to insert text and code into a line on the site without issuing a line break.
+* iframe - the iframe tag <" iframe src="" "><"/iframe"> was used to embed the youtube video onto the web site. being i
+* links - the a tag for links <"a href="" "><"/a"> was used to link other URLs into the site.
+* pictures -  the image tag <"img src="" alt="" "> was used to place a picture on the site.
 
 ## Steps
 *
