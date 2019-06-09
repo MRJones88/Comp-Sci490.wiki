@@ -1,3 +1,4 @@
+Welcome to the Comp-Sci490 In class Program One wiki Page!
 
 ## layout
 This file is broken down into two directories each containing one part of the assignment ( RWD HTML and Calculator HTML ).
