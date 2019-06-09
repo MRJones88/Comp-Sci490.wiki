@@ -1,4 +1,4 @@
-Welcome to the Comp-Sci490 wiki!
+Welcome to the Comp-Sci490 In class Program One wiki Page!
 
 # Web Links
 * HTML task [index.html](https://mrjones88.github.io/Comp-Sci490/ICP1-master/index.html)
