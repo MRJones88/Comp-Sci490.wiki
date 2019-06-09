@@ -18,18 +18,14 @@ Welcome to the Comp-Sci490 wiki!
 * pictures -  the image tag <"img src="" alt="" "> was used to place a picture on the site.
 
 ## Steps
-<ol>
-	<ls>
-		after cloning the repositor to my pc, I added the /source and /documents folder and created the index.html file.
-	</ls>
-	<ls>
-		next I added a title and standard style for an html document
-	</ls>
-	<ls> after filling in a "top bar" and "footer" I started work on the main content, all of which was nested inside the <"body"> tag.
-	</ls>
-	<ls> after finishing up all the content, I created a CSS style sheet and begain to play with the look and feel of the site.
-	</ls>
-	<ls> lastly I added the youtube video and any last touches and pushed the repositiory back to GitHub.
- </ol>
+* after cloning the repository to my pc, I added the /source and /documents folder and created the index.html file.
+
+* next I added a title and standard style for an HTML document
+
+* after filling in a "top bar" and "footer" I started work on the main content, all of which was nested inside the <"body"> tag.
+
+* after finishing up all the content, I created a CSS style sheet and began to play with the look and feel of the site.
+
+* Lastly I added the youtube video and any last touches and pushed the repository back to GitHub.
 
  * the video can be found [here](https://youtu.be/0fKg7e37bQE)
