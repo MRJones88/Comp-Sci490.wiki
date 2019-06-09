@@ -1,6 +1,3 @@
-# ICP2 Calculator and RWD task
-
-***
 
 ## layout
 This file is broken down into two directories each containing one part of the assignment ( RWD HTML and Calculator HTML ).
