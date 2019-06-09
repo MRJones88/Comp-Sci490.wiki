@@ -56,5 +56,3 @@ _RWDtask Medium_
 
 _RWDtask Small_
 ***
-
-
