@@ -18,7 +18,6 @@ Welcome to the Comp-Sci490 wiki!
 * pictures -  the image tag <"img src="" alt="" "> was used to place a picture on the site.
 
 ## Steps
-*
 <ol>
 	<ls>
 		after cloning the repositor to my pc, I added the /source and /documents folder and created the index.html file.
