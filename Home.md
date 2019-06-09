@@ -29,3 +29,10 @@ Welcome to the Comp-Sci490 wiki!
 * Lastly I added the youtube video and any last touches and pushed the repository back to GitHub.
 
  * the video can be found [here](https://youtu.be/0fKg7e37bQE)
+
+# Google Clone Task
+* I added the notification bell icon and my google profile picture to the supplied page, I also took the picture of the history supplied and added that to the site. My Google home page does not have the same recent views, it instead has my "favorites"
+
+* [Google Clone](https://mrjones88.github.io/Comp-Sci490/ICP1-master/Sources/Googleclone.html)
+
+![Google page](https://mrjones88.github.io/Comp-Sci490/ICP1-master/Documents/Googleclone.PNG) 
